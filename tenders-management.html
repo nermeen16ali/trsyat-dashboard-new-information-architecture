@@ -10,12 +10,13 @@
     content="نوفر لكم بيئة ذكية لإدارة المناقصات من البحث وحتى التقديم. هدفنا هو دعم نموكم من خلال تسهيل الوصول إلى الفرص وتعزيز ميزتكم التنافسية." />
   <!--Inter Font-->
 <link
-    href="assets/css/inter.css"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&amp;display=swap"
     rel="stylesheet">
   <!-- Bootstrap 5 RTL CSS -->
-  <link href="assets/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
   <!-- Custom CSS -->
   <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/buttons.css" />
 </head>
 
 <body>
@@ -47,8 +48,8 @@
           <p class="fz-12 text-gray mb-0">لا تزال خدمتا "طلب عرض" و"طلب استشارة" من فريق ترسيات متاحتين ضمن رصيد باقتك الحالية.</p>
         </div>
         <div class="modal-footer gap-3 flex-nowrap">
-          <a href="upgrade.html" class="btn-main btn-primary w-100">ترقية الباقة</a>
-          <button type="button" class="btn-main btn-primary-outline w-100" data-bs-dismiss="modal">ليس الآن</button>
+          <a href="upgrade.html" class="t-btn t-btn--upgrade t-btn--block"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g opacity="0.4"><path d="M15.8333 13.3333V5.41667C15.8333 4.5 15.0833 3.75 14.1666 3.75H10.4166" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 1.66675L10 3.75008L12.5 5.83341" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><path opacity="0.4" d="M4.16663 7.5V13.3333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.37496 7.08342C5.87073 7.08342 7.08329 5.87085 7.08329 4.37508C7.08329 2.87931 5.87073 1.66675 4.37496 1.66675C2.87919 1.66675 1.66663 2.87931 1.66663 4.37508C1.66663 5.87085 2.87919 7.08342 4.37496 7.08342Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.16663 18.3333C5.54734 18.3333 6.66663 17.214 6.66663 15.8333C6.66663 14.4525 5.54734 13.3333 4.16663 13.3333C2.78591 13.3333 1.66663 14.4525 1.66663 15.8333C1.66663 17.214 2.78591 18.3333 4.16663 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.8334 18.3333C17.2141 18.3333 18.3334 17.214 18.3334 15.8333C18.3334 14.4525 17.2141 13.3333 15.8334 13.3333C14.4527 13.3333 13.3334 14.4525 13.3334 15.8333C13.3334 17.214 14.4527 18.3333 15.8334 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ترقية الباقة</a>
+          <button type="button" class="t-btn t-btn--secondary t-btn--block" data-bs-dismiss="modal">ليس الآن</button>
         </div>
       </div>
     </div>
@@ -57,7 +58,7 @@
   <div class="modal fade" id="GeneralTenderOrderModal" tabindex="-1" aria-labelledby="GeneralTenderOrderModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content w-620">
-        <form id="generalTenderOrderForm" method="post" action="/Customer/Tenders/SubmitOrder">
+        <form id="generalTenderOrderForm" method="post" action="/Customer/Tenders/SubmitOrder" data-validate data-success="تم إرسال طلبك، وسنتواصل معك عبر المحادثات.">
           <input type="hidden" id="generalOrderReferenceNumber" name="ReferenceNumber" />
           <input type="hidden" name="ReturnUrl" />
           <div class="modal-header brd-btm">
@@ -117,8 +118,8 @@
             </div>
           </div>
           <div class="modal-footer gap-3 flex-nowrap">
-            <button type="submit" class="btn-main btn-primary w-100" id="submitGeneralTenderOrderButton">إرسال طلب العرض</button>
-            <button type="button" class="btn-main btn-primary-outline w-100" data-bs-dismiss="modal">تراجع</button>
+            <button type="submit" class="t-btn t-btn--primary t-btn--block" id="submitGeneralTenderOrderButton">إرسال طلب العرض</button>
+            <button type="button" class="t-btn t-btn--secondary t-btn--block" data-bs-dismiss="modal">تراجع</button>
           </div>
         </form>
       </div>
@@ -284,7 +285,7 @@
               </div>
             </div>
             <a href="notifications.html"
-              class="d-block p-10 fz-14 fw-medium w-100 rounded-12 btn-primary w-100 text-center">
+              class="t-btn t-btn--primary t-btn--block">
               عرض جميع الإشعارات
             </a>
           </div>
@@ -321,8 +322,8 @@
           </div>
         </div>
         <div class="modal-footer">
-          <button type="button" class="btn-main btn-primary" id="confirmAddManagedTender" disabled aria-disabled="true">إضافة</button>
-          <button type="button" class="btn-main btn-primary-outline" data-bs-dismiss="modal">تراجع</button>
+          <button type="button" class="t-btn t-btn--primary t-btn--block" id="confirmAddManagedTender" disabled aria-disabled="true">إضافة</button>
+          <button type="button" class="t-btn t-btn--secondary t-btn--block" data-bs-dismiss="modal">تراجع</button>
         </div>
       </div>
     </div>
@@ -392,10 +393,10 @@
           </div>
         </div>
         <div class="modal-footer pt-0 gap-3 flex-nowrap">
-          <button class="btn-main btn-primary w-100" id="confirmMoveBtn">
+          <button class="t-btn t-btn--primary t-btn--block" id="confirmMoveBtn">
             تأكيد النقل
           </button>
-          <button type="button" class="btn-main btn-primary-outline w-100" data-bs-dismiss="modal" aria-label="Close">
+          <button type="button" class="t-btn t-btn--secondary t-btn--block" data-bs-dismiss="modal" aria-label="Close">
             تراجع
           </button>
         </div>
@@ -485,7 +486,7 @@
               </svg>
             </button>
             <ul class="dropdown-menu main-menu" aria-labelledby="dropdownMenuButtonheader">
-              <li><a class="dropdown-item" href="profile.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M3.4 22c0-3.9 3.9-7 8.6-7 1 0 1.9.1 2.8.4" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M18.2 21.6a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6ZM18.2 14.8v1.2M18.2 21.6v1.2M21.2 17.1l-1 .6M16.2 20.5l-1 .6M15.2 17.1l1 .6M20.2 20.5l1 .6" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /></svg>الملف الشخصي</a></li>
+              <li><a class="dropdown-item" href="profile.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path opacity="0.4" d="M12.1207 12.7805C12.0507 12.7705 11.9607 12.7705 11.8807 12.7805C10.1207 12.7205 8.7207 11.2805 8.7207 9.51047C8.7207 7.70047 10.1807 6.23047 12.0007 6.23047C13.8107 6.23047 15.2807 7.70047 15.2807 9.51047C15.2707 11.2805 13.8807 12.7205 12.1207 12.7805Z" fill="black" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.34" d="M18.7398 19.3805C16.9598 21.0105 14.5998 22.0005 11.9998 22.0005C9.39977 22.0005 7.03977 21.0105 5.25977 19.3805C5.35977 18.4405 5.95977 17.5205 7.02977 16.8005C9.76977 14.9805 14.2498 14.9805 16.9698 16.8005C18.0398 17.5205 18.6398 18.4405 18.7398 19.3805Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>الملف الشخصي</a></li>
               <li><a class="dropdown-item" href="subscription.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20 8v9c0 3-1.5 5-5 5H9c-3.5 0-5-2-5-5V7c0-3 1.5-5 5-5h6" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M15 2l5 6h-3c-1.5 0-2-.5-2-2V2Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 17v-3M12 17v-5M16 17v-2" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>الاشتراك والفوترة</a></li>
               <li><a class="dropdown-item" href="preferences.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path opacity="0.4" d="M4 7h9M17 7h3M4 17h3M11 17h9" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M4 12h16" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>تفضيلات الترشيح والإشعارات</a></li>
               <hr class="m-0">
@@ -532,17 +533,12 @@
               </svg>
             </button>
             <ul class="dropdown-menu main-menu" aria-labelledby="helpMenuButton">
-              <li><a class="dropdown-item" href="user-guide.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20 11V8.5L14.5 3H8C5 3 4 4 4 7v10c0 3 1 4 4 4h3" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M14.5 3v3c0 2 1 3 3 3H20" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M17 20a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM21 21l-1.8-1.8" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>دليل الاستخدام</a></li>
+              <li><a class="dropdown-item" href="user-guide.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M15.8926 15.8908C19.1509 12.6324 19.1509 7.35742 15.8926 4.10742" stroke="black" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M4.10781 4.10742C0.849479 7.36576 0.849479 12.6408 4.10781 15.8908" stroke="black" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M7.25 17.8418C8.14167 18.1501 9.06666 18.3002 9.99999 18.3002C10.9333 18.2918 11.8583 18.1501 12.75 17.8418" stroke="black" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M7.25 2.15759C8.14167 1.84926 9.06666 1.69922 9.99999 1.69922C10.9333 1.69922 11.8583 1.84926 12.75 2.15759" stroke="black" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M7.2832 10.0008V8.60911C7.2832 6.87578 8.50822 6.16743 10.0082 7.0341L11.2165 7.73412L12.4249 8.4341C13.9249 9.30076 13.9249 10.7175 12.4249 11.5841L11.2165 12.2841L10.0082 12.9841C8.50822 13.8508 7.2832 13.1424 7.2832 11.4091V10.0008Z" stroke="black" stroke-width="1.25" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" /></svg>دليل الاستخدام</a></li>
               <li><a class="dropdown-item" href="support.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path opacity="0.4" d="M5 18v-5.5C5 8.4 8.1 5 12 5s7 3.4 7 7.5V18" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M5 13.5h1c1.1 0 2 .9 2 2V18c0 1.1-.9 2-2 2H5c-.6 0-1-.4-1-1v-4.5c0-.6.4-1 1-1Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M19 13.5h-1c-1.1 0-2 .9-2 2V18c0 1.1.9 2 2 2h1c.6 0 1-.4 1-1v-4.5c0-.6-.4-1-1-1Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>الدعم الفني</a></li>
               <li><a class="dropdown-item" href="account-team.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M2.5 21c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M16 3.3a4 4 0 0 1 0 7.4M18.5 14.8c1.8.9 3 2.9 3 5.2" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>فريق متابعة حسابك</a></li>
             </ul>
           </div>
-          <a href="upgrade.html" class="btn-primary-shadowed">
-            <div class="btn-shadow-top"></div>
-            <div class="btn-shadow-bottom"></div>
-            <img src="images/programming-arrow.svg" alt="" />
-            ترقية الحساب
-          </a>
+          <a href="upgrade.html" class="t-btn t-btn--upgrade t-btn--sm"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g opacity="0.4"><path d="M15.8333 13.3333V5.41667C15.8333 4.5 15.0833 3.75 14.1666 3.75H10.4166" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 1.66675L10 3.75008L12.5 5.83341" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><path opacity="0.4" d="M4.16663 7.5V13.3333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.37496 7.08342C5.87073 7.08342 7.08329 5.87085 7.08329 4.37508C7.08329 2.87931 5.87073 1.66675 4.37496 1.66675C2.87919 1.66675 1.66663 2.87931 1.66663 4.37508C1.66663 5.87085 2.87919 7.08342 4.37496 7.08342Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.16663 18.3333C5.54734 18.3333 6.66663 17.214 6.66663 15.8333C6.66663 14.4525 5.54734 13.3333 4.16663 13.3333C2.78591 13.3333 1.66663 14.4525 1.66663 15.8333C1.66663 17.214 2.78591 18.3333 4.16663 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.8334 18.3333C17.2141 18.3333 18.3334 17.214 18.3334 15.8333C18.3334 14.4525 17.2141 13.3333 15.8334 13.3333C14.4527 13.3333 13.3334 14.4525 13.3334 15.8333C13.3334 17.214 14.4527 18.3333 15.8334 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ترقية الحساب</a>
         </div>
       </div>
     </div>
@@ -629,7 +625,7 @@
     <!-- Section navigation (المنافسات) -->
     <nav class="ia-local" aria-label="المنافسات">
       <span class="ia-local-title">المنافسات</span>
-      <div class="ia-local-links"><a href="nominated-tenders.html" class="ia-local-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.2-8.56" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M17 12a5 5 0 1 1-3.6-4.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 12l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15.5 4.5L19 5l.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 12h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>المرشّحة لك</span></a><a href="tenders-management.html" class="ia-local-link active" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M8 2v3M16 2v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M3.5 9.1h17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M21 8.5V17c0 3-1.5 5-5 5H8c-3.5 0-5-2-5-5V8.5c0-3 1.5-5 5-5h8c3.5 0 5 2 5 5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M9 15l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg><span>منافساتي</span></a></div>
+      <div class="ia-local-links"><a href="nominated-tenders.html" class="ia-local-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-6.2-8.56" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M17 12a5 5 0 1 1-3.6-4.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 12l7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15.5 4.5L19 5l.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 12h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>المرشّحة لك</span></a><a href="tenders-management.html" class="ia-local-link active" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M21 7.5v9c0 3-1.5 5-5 5H8c-3.5 0-5-2-5-5v-9c0-3 1.5-5 5-5h8c3.5 0 5 2 5 5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15.5 2.5v7.3c0 .5-.6.7-.9.4l-2.250-2.100a.5.5 0 0 0-.7 0L9.400 10.200c-.3.3-.9.1-.9-.4V2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M12.5 14h4.5M8.5 17.5H17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg><span>منافساتي</span></a></div>
     </nav>
     <!-- Page Header -->
     <div class="page-header d-flex flex-column flex-md-row gap-4 align-items-md-center justify-content-md-between">
@@ -639,12 +635,12 @@
         <svg xmlns="http://www.w3.org/2000/svg" width="8" height="15" viewBox="0 0 8 15" fill="none" aria-hidden="true"><path d="M6.66461 0.74995L1.23128 6.18328C0.589611 6.82495 0.589611 7.87495 1.23128 8.51662L6.66461 13.95" stroke="black" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         <h2 class="active">منافساتي</h2>
       </div>
-        <button class="outline-primary-gray bordered-40 fz-10 d-flex align-items-center gap-10">
+        <button data-video-help class="outline-primary-gray bordered-40 fz-10 d-flex align-items-center gap-10">
           <span>فيديو شرح</span>
           <img src="images/play-cricle.svg" alt="فيديو شرح">
         </button>
       </div>
-      <button class="btn-base btn-main fz-14 fw-medium h-41" data-bs-toggle="modal" data-bs-target="#addTenderModal">
+      <button class="t-btn t-btn--strong" data-bs-toggle="modal" data-bs-target="#addTenderModal">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
           <path d="M8 3.33301V12.6663" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"
             stroke-linejoin="round" />
@@ -659,13 +655,8 @@
       <span class="tm-upsell-row-icon"><svg width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.33333 3.33333L9.42083 6.27167C9.65 6.89 9.765 7.19917 9.98333 7.4175C10.2017 7.63583 10.5108 7.75083 11.1292 7.98L14.1667 9.16667L11.1292 10.2875C10.5108 10.5167 10.2017 10.6317 9.98333 10.85C9.765 11.0683 9.65 11.3775 9.42083 11.9958L8.33333 15L7.24583 11.9958C7.01667 11.3775 6.90167 11.0683 6.68333 10.85C6.465 10.6317 6.15583 10.5167 5.5375 10.2875L2.5 9.16667L5.5375 7.98C6.15583 7.75083 6.465 7.63583 6.68333 7.4175C6.90167 7.19917 7.01667 6.89 7.24583 6.27167L8.33333 3.33333Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path opacity="0.5" d="M15 1.66667V5M16.6667 3.33333H13.3333M15.8333 13.3333V16.6667M17.5 15H14.1667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
       <p class="tm-upsell-row-text mb-0"><span class="fw-medium">أنشئ عروضك بنفسك خلال دقائق مع مولد العروض الذكي.</span> متاح في باقة ترسيات الذكية.</p>
       <div class="tm-upsell-row-actions">
-        <button type="button" class="btn-main outline-primary-gray fz-14 h-41 d-flex align-items-center gap-1" data-bs-toggle="modal" data-bs-target="#smartPlanUpsellModal"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M10 18.3333C14.5833 18.3333 18.3333 14.5833 18.3333 10C18.3333 5.41667 14.5833 1.66667 10 1.66667C5.41667 1.66667 1.66667 5.41667 1.66667 10C1.66667 14.5833 5.41667 18.3333 10 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.5" d="M10 6.66667V10.8333M9.99542 13.3333H10.0029" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>اعرف المزيد</button>
-        <a href="upgrade.html" class="btn-primary-shadowed">
-          <div class="btn-shadow-top"></div>
-          <div class="btn-shadow-bottom"></div>
-          <img src="images/programming-arrow.svg" alt="" />
-          ترقية الباقة
-        </a>
+        <button type="button" class="t-btn t-btn--secondary" data-bs-toggle="modal" data-bs-target="#smartPlanUpsellModal"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M10 18.3333C14.5833 18.3333 18.3333 14.5833 18.3333 10C18.3333 5.41667 14.5833 1.66667 10 1.66667C5.41667 1.66667 1.66667 5.41667 1.66667 10C1.66667 14.5833 5.41667 18.3333 10 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.5" d="M10 6.66667V10.8333M9.99542 13.3333H10.0029" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>اعرف المزيد</button>
+        <a href="upgrade.html" class="t-btn t-btn--upgrade"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g opacity="0.4"><path d="M15.8333 13.3333V5.41667C15.8333 4.5 15.0833 3.75 14.1666 3.75H10.4166" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 1.66675L10 3.75008L12.5 5.83341" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><path opacity="0.4" d="M4.16663 7.5V13.3333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.37496 7.08342C5.87073 7.08342 7.08329 5.87085 7.08329 4.37508C7.08329 2.87931 5.87073 1.66675 4.37496 1.66675C2.87919 1.66675 1.66663 2.87931 1.66663 4.37508C1.66663 5.87085 2.87919 7.08342 4.37496 7.08342Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.16663 18.3333C5.54734 18.3333 6.66663 17.214 6.66663 15.8333C6.66663 14.4525 5.54734 13.3333 4.16663 13.3333C2.78591 13.3333 1.66663 14.4525 1.66663 15.8333C1.66663 17.214 2.78591 18.3333 4.16663 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.8334 18.3333C17.2141 18.3333 18.3334 17.214 18.3334 15.8333C18.3334 14.4525 17.2141 13.3333 15.8334 13.3333C14.4527 13.3333 13.3334 14.4525 13.3334 15.8333C13.3334 17.214 14.4527 18.3333 15.8334 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ترقية الباقة</a>
       </div>
       <button type="button" class="btn-close tm-upsell-row-close" data-bs-dismiss="alert" aria-label="إخفاء"></button>
     </div>
@@ -827,15 +818,15 @@
                     <span class="black-text fz-12 fw-medium">200.00 <img src="images/ryall.svg" alt="ريال"></span>
                   </div>
                 </div>
-                <a href="tender-details.html?referenceNumber=261239004117" class="d-flex align-items-center justify-content-center gap-2 mt-3 w-100 text-center btn-main btn-primary"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path opacity="0.5" d="M12.9833 10C12.9833 11.65 11.65 12.9833 10 12.9833C8.35 12.9833 7.01667 11.65 7.01667 10C7.01667 8.35 8.35 7.01667 10 7.01667C11.65 7.01667 12.9833 8.35 12.9833 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 16.8917C12.9417 16.8917 15.6833 15.1583 17.5917 12.1583C18.3417 10.9833 18.3417 9.00833 17.5917 7.83333C15.6833 4.83333 12.9417 3.1 10 3.1C7.05833 3.1 4.31667 4.83333 2.40833 7.83333C1.65833 9.00833 1.65833 10.9833 2.40833 12.1583C4.31667 15.1583 7.05833 16.8917 10 16.8917Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>التفاصيل</a>
+                <a href="tender-details.html?referenceNumber=261239004117" class="t-btn t-btn--primary t-btn--block mt-3"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path opacity="0.5" d="M12.9833 10C12.9833 11.65 11.65 12.9833 10 12.9833C8.35 12.9833 7.01667 11.65 7.01667 10C7.01667 8.35 8.35 7.01667 10 7.01667C11.65 7.01667 12.9833 8.35 12.9833 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 16.8917C12.9417 16.8917 15.6833 15.1583 17.5917 12.1583C18.3417 10.9833 18.3417 9.00833 17.5917 7.83333C15.6833 4.83333 12.9417 3.1 10 3.1C7.05833 3.1 4.31667 4.83333 2.40833 7.83333C1.65833 9.00833 1.65833 10.9833 2.40833 12.1583C4.31667 15.1583 7.05833 16.8917 10 16.8917Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>التفاصيل</a>
                 <div class="d-flex gap-2 mt-2">
-                  <button type="button" class="btn-main btn-primary-outline flex-fill d-flex align-items-center justify-content-center gap-1" data-bs-toggle="modal" data-bs-target="#GeneralTenderOrderModal" data-proposal-type="proposal"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M17.5 8.33333V12.5C17.5 16.6667 15.8333 18.3333 11.6667 18.3333H8.33333C4.16667 18.3333 2.5 16.6667 2.5 12.5V7.5C2.5 3.33333 4.16667 1.66667 8.33333 1.66667H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.5 8.33333H14.1667C11.6667 8.33333 10.8333 7.5 10.8333 5V1.66667L17.5 8.33333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.5" d="M5.83333 10.8333H10.8333M5.83333 14.1667H9.16667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>طلب عرض</button>
-                  <button type="button" class="btn-main btn-primary-outline flex-fill d-flex align-items-center justify-content-center gap-1" data-bs-toggle="modal" data-bs-target="#GeneralTenderOrderModal" data-proposal-type="consultation"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7.08333 15.8333H6.66667C3.33333 15.8333 1.66667 15 1.66667 10.8333V6.66667C1.66667 3.33333 3.33333 1.66667 6.66667 1.66667H13.3333C16.6667 1.66667 18.3333 3.33333 18.3333 6.66667V10.8333C18.3333 14.1667 16.6667 15.8333 13.3333 15.8333H12.9167C12.6583 15.8333 12.4083 15.9583 12.25 16.1667L11 17.8333C10.45 18.5667 9.55 18.5667 9 17.8333L7.75 16.1667C7.61667 15.9833 7.30833 15.8333 7.08333 15.8333Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.5" d="M5.83333 6.66667H14.1667M5.83333 10.8333H10.8333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>طلب استشارة</button>
+                  <button type="button" class="t-btn t-btn--secondary flex-fill" data-bs-toggle="modal" data-bs-target="#GeneralTenderOrderModal" data-proposal-type="proposal"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path opacity="0.4" d="M8 6.5V5.8C8 3.7 9 3 11 3h5.2L21 7.8v7.4c0 2-1 2.8-3 2.8h-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M3 10.3C3 8.2 4 7.5 6 7.5h5.2L16 12.3v6.9c0 2.1-1 2.8-3 2.8H6c-2 0-3-.7-3-2.8v-8.9Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path opacity="0.4" d="M6.5 15h5M6.5 18h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>طلب عرض</button>
+                  <button type="button" class="t-btn t-btn--secondary flex-fill" data-bs-toggle="modal" data-bs-target="#GeneralTenderOrderModal" data-proposal-type="consultation"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path opacity="0.4" d="M9 5.6C10 3.5 12.1 2 14.6 2 18.1 2 21 4.7 21 8c0 1.4-.5 2.7-1.4 3.7l.9 2.8-2.8-1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M16.5 11.5c0 3.3-2.9 6-6.5 6-1 0-1.9-.2-2.8-.5L3.5 18.5l1-3.3c-.6-1.1-1-2.4-1-3.7 0-3.3 2.9-6 6.5-6s6.5 2.7 6.5 6Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M7.2 11.5h.01M10 11.5h.01M12.8 11.5h.01" stroke="currentColor" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" /></svg>طلب استشارة</button>
                 </div>
                 <!-- Smart Trsyat plan: render this link instead of the locked button below
                 <a href="smart-proposal-generator.html?start=government&amp;referenceNumber=261239004117&amp;tenderName=%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%20%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A8%D9%83%D8%B1%D8%A9%20%D8%B5%D9%86%D8%AF%D9%88%D9%82%20%D8%AE%D8%B1%D8%A7%D8%B7%D9%8A%D9%85%20%D8%A5%D8%B7%D9%81%D8%A7%D8%A1%20%D8%AD%D8%B1%D9%8A%D9%82" class="btn-main btn-primary-outline w-100 mt-2 d-flex align-items-center justify-content-center gap-1"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.33333 3.33333L9.42083 6.27167C9.65 6.89 9.765 7.19917 9.98333 7.4175C10.2017 7.63583 10.5108 7.75083 11.1292 7.98L14.1667 9.16667L11.1292 10.2875C10.5108 10.5167 10.2017 10.6317 9.98333 10.85C9.765 11.0683 9.65 11.3775 9.42083 11.9958L8.33333 15L7.24583 11.9958C7.01667 11.3775 6.90167 11.0683 6.68333 10.85C6.465 10.6317 6.15583 10.5167 5.5375 10.2875L2.5 9.16667L5.5375 7.98C6.15583 7.75083 6.465 7.63583 6.68333 7.4175C6.90167 7.19917 7.01667 6.89 7.24583 6.27167L8.33333 3.33333Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path opacity="0.5" d="M15 1.66667V5M16.6667 3.33333H13.3333M15.8333 13.3333V16.6667M17.5 15H14.1667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>إنشاء عرض ذكي</a>
                 -->
-                <button type="button" class="btn-main btn-primary-outline w-100 mt-2 d-flex align-items-center justify-content-center gap-1 tm-smart-locked"
+                <button type="button" class="t-btn t-btn--secondary t-btn--block mt-2 tm-smart-locked"
                   data-bs-toggle="modal" data-bs-target="#smartPlanUpsellModal" aria-label="إنشاء عرض ذكي — يتطلب ترقية الباقة">
                   <svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.33333 3.33333L9.42083 6.27167C9.65 6.89 9.765 7.19917 9.98333 7.4175C10.2017 7.63583 10.5108 7.75083 11.1292 7.98L14.1667 9.16667L11.1292 10.2875C10.5108 10.5167 10.2017 10.6317 9.98333 10.85C9.765 11.0683 9.65 11.3775 9.42083 11.9958L8.33333 15L7.24583 11.9958C7.01667 11.3775 6.90167 11.0683 6.68333 10.85C6.465 10.6317 6.15583 10.5167 5.5375 10.2875L2.5 9.16667L5.5375 7.98C6.15583 7.75083 6.465 7.63583 6.68333 7.4175C6.90167 7.19917 7.01667 6.89 7.24583 6.27167L8.33333 3.33333Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path opacity="0.5" d="M15 1.66667V5M16.6667 3.33333H13.3333M15.8333 13.3333V16.6667M17.5 15H14.1667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>إنشاء عرض ذكي<svg class="tm-lock" width="14" height="14" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M5 8.33333V6.66667C5 3.90833 5.83333 1.66667 10 1.66667C14.1667 1.66667 15 3.90833 15 6.66667V8.33333" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.1667 18.3333H5.83333C2.5 18.3333 1.66667 17.5 1.66667 14.1667V12.5C1.66667 9.16667 2.5 8.33333 5.83333 8.33333H14.1667C17.5 8.33333 18.3333 9.16667 18.3333 12.5V14.1667C18.3333 17.5 17.5 18.3333 14.1667 18.3333Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </button>
@@ -888,15 +879,18 @@
   </div>
 
   <!-- Bootstrap JS -->
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <!-- Custom JS -->
+  <script src="js/feedback.js"></script>
   <script src="js/main.js" defer></script>
-  <script src="assets/js/Sortable.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
   <script src="js/kanban.js" defer></script>
   <script src="js/order-mode.js" defer></script>
 
 
 
+  <!-- Preview only: shows saving and success without a backend. Delete for production. -->
+  <script src="js/feedback-preview.js"></script>
 </body>
 
 </html>
