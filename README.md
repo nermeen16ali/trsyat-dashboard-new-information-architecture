@@ -1,0 +1,1 @@
+# trsyat-dashboard-new-information-architecture
